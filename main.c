@@ -1,6 +1,6 @@
 #include "jeu.h"
 
-int main() {
+/*int main() {
     lancer_jeu();
     return 0;
-}
+}*/

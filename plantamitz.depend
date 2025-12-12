@@ -1,0 +1,54 @@
+# depslib dependency file v1.0
+1765534799 source:c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\contrats.c
+	"contrats.h"
+
+1765374915 c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\contrats.h
+
+1765534799 source:c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\couleurs.c
+	"couleurs.h"
+
+1765540288 c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\couleurs.h
+	<windows.h>
+
+1765534799 source:c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\curseur.c
+	"curseur.h"
+
+1765534799 c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\curseur.h
+	<windows.h>
+
+1765534799 source:c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\jeu.c
+	"jeu.h"
+
+1765374910 c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\jeu.h
+	"matrice.h"
+	"curseur.h"
+	"couleurs.h"
+	"contrats.h"
+	"scores.h"
+	"permutation.h"
+	"sauvegarde.h"
+
+1765374930 c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\matrice.h
+
+1765534737 c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\scores.h
+
+1765374905 c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\permutation.h
+
+1765534799 c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\sauvegarde.h
+	<stdio.h>
+
+1765534799 source:c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\matrice.c
+	"matrice.h"
+	<stdlib.h>
+	<time.h>
+
+1765534799 source:c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\permutation.c
+	"permutation.h"
+	"matrice.h"
+
+1765534799 source:c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\sauvegarde.c
+	"sauvegarde.h"
+
+1765534799 source:c:\users\marie\documents\ece\ing3\s1\algorithmique\plantamitz\scores.c
+	"scores.h"
+
