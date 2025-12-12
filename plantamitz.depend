@@ -1,0 +1,53 @@
+# depslib dependency file v1.0
+1765537308 source:c:\users\sasha\plantamitz-2025\contrats.c
+	"contrats.h"
+
+1765537308 c:\users\sasha\plantamitz-2025\contrats.h
+
+1765537308 source:c:\users\sasha\plantamitz-2025\couleurs.c
+	"couleurs.h"
+
+1765547062 c:\users\sasha\plantamitz-2025\couleurs.h
+	<windows.h>
+
+1765537308 source:c:\users\sasha\plantamitz-2025\curseur.c
+	"curseur.h"
+
+1765537308 c:\users\sasha\plantamitz-2025\curseur.h
+	<windows.h>
+
+1765537308 source:c:\users\sasha\plantamitz-2025\jeu.c
+	"jeu.h"
+
+1765537308 c:\users\sasha\plantamitz-2025\jeu.h
+	"matrice.h"
+	"curseur.h"
+	"couleurs.h"
+	"contrats.h"
+	"scores.h"
+	"permutation.h"
+	"sauvegarde.h"
+
+1765537308 c:\users\sasha\plantamitz-2025\matrice.h
+
+1765537308 c:\users\sasha\plantamitz-2025\scores.h
+
+1765537308 c:\users\sasha\plantamitz-2025\permutation.h
+
+1765537308 c:\users\sasha\plantamitz-2025\sauvegarde.h
+	<stdio.h>
+
+1765537308 source:c:\users\sasha\plantamitz-2025\permutation.c
+	"permutation.h"
+	"matrice.h"
+
+1765537308 source:c:\users\sasha\plantamitz-2025\sauvegarde.c
+	"sauvegarde.h"
+
+1765537308 source:c:\users\sasha\plantamitz-2025\scores.c
+	"scores.h"
+
+1765546935 source:c:\users\sasha\plantamitz-2025\main.c
+	"jeu.h"
+	<time.h>
+
